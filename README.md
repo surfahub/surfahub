@@ -6,7 +6,7 @@ Austin, Texas · Open to senior native-platform engineering roles · [LinkedIn](
 
 I build native applications that people rely on. I spent nearly five years working on internal enterprise applications at Apple through Red Oak Technologies, modernizing existing software without disrupting the people using it.
 
-## Featured project
+## Featured projects
 
 ### [CadenceRunner](https://github.com/surfahub/CadenceRunner)
 
@@ -22,6 +22,18 @@ A native running metronome for iPhone, iPad and Apple Watch, with a macOS demo.
 - Four core XCTest cases and one iPhone simulator UI test passed; unsigned Release archive built. Physical device and distribution verification remain in progress.
 
 [Architecture & source](https://github.com/surfahub/CadenceRunner#readme) · [Verification results](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Verification.md) · [Release checklist](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Release.md)
+
+### [AuthFlow](https://github.com/surfahub/AuthFlow)
+
+A standalone native iOS demonstration of cancellation-safe async session ownership in Swift 6.
+
+<p><a href="https://github.com/surfahub/AuthFlow"><img src="https://raw.githubusercontent.com/surfahub/AuthFlow/main/Documentation/Screenshots/signed-out.png" width="150" alt="AuthFlow sign-in demo"></a> <a href="https://github.com/surfahub/AuthFlow"><img src="https://raw.githubusercontent.com/surfahub/AuthFlow/main/Documentation/Screenshots/authenticated.png" width="150" alt="AuthFlow authenticated demo session"></a></p>
+
+- SwiftUI with a native UIKit secure-input adapter, strict concurrency and dependency injection.
+- Deterministic tests reproduce a superseded request completing late; only the current request can change session state.
+- Seven core unit tests and two iPhone simulator UI tests passed; unsigned Release archive built. Uses a local synthetic service, not production authentication.
+
+[Architecture decisions](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Verification.md)
 
 ## Engineering focus
 
