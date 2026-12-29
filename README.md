@@ -59,6 +59,12 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 
 [Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
 
+## Learning resource
+
+[Swift Interview Practice](https://surfahub.github.io/swift-interview-practice/) · [Source and verification](https://github.com/surfahub/swift-interview-practice)
+
+An interactive, documentation-based collection of original Swift and Apple-platform practice questions. The first edition includes 18 reviewed scenarios with references, explicit verification limits and browser-local study marks.
+
 ## Engineering focus
 
 | Area | Focus |
