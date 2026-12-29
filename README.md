@@ -1,0 +1,37 @@
+# Vladislav Tugolukov
+
+**Senior Software Engineer · iOS & macOS | Swift, SwiftUI, UIKit, AppKit**
+
+Austin, Texas · Open to senior native-platform engineering roles · [LinkedIn](https://www.linkedin.com/in/surfa/)
+
+I build native applications that people rely on. I spent nearly five years working on internal enterprise applications at Apple through Red Oak Technologies, modernizing existing software without disrupting the people using it.
+
+## Featured project
+
+### [CadenceRunner](https://github.com/surfahub/CadenceRunner)
+
+A native running metronome for iPhone, iPad and Apple Watch, with a macOS demo.
+
+<p>
+  <a href="https://github.com/surfahub/CadenceRunner"><img src="https://raw.githubusercontent.com/surfahub/CadenceRunner/main/Documentation/Screenshots/iPhone.png" width="150" alt="CadenceRunner on iPhone"></a>
+  <a href="https://github.com/surfahub/CadenceRunner"><img src="https://raw.githubusercontent.com/surfahub/CadenceRunner/main/Documentation/Screenshots/Watch.png" width="140" alt="CadenceRunner on Apple Watch"></a>
+</p>
+
+- SwiftUI, AVAudioEngine, WidgetKit and native media controls.
+- Audio-clock scheduling, state isolation, background audio configuration and independent watchOS app.
+- Four core XCTest cases and one iPhone simulator UI test passed; unsigned Release archive built. Physical device and distribution verification remain in progress.
+
+[Architecture & source](https://github.com/surfahub/CadenceRunner#readme) · [Verification results](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Verification.md) · [Release checklist](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Release.md)
+
+## Engineering focus
+
+| Area | Focus |
+| --- | --- |
+| Native platforms | iOS, iPadOS, macOS, SwiftUI, UIKit, AppKit, Objective-C |
+| Architecture | Modular design, dependency injection, legacy modernization |
+| Reliability | Swift concurrency, lifecycle, cancellation, automated testing |
+| Emerging focus | Applied AI, agentic development workflows, tool integration and evals |
+
+I'm building out my public portfolio with small, testable native projects and independently reproducible experiments. Proprietary work is not shared here.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/surfa/)
