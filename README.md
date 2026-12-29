@@ -47,6 +47,18 @@ A native iPhone and iPad place-discovery demo, with MapKit search and an indepen
 
 [Architecture decisions](https://github.com/surfahub/Places/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/Places/blob/main/Documentation/Verification.md)
 
+### [CreatorFlow](https://github.com/surfahub/CreatorFlow)
+
+A native editorial planning workspace for creators on iPhone, iPad and macOS. Plan Posts, Reels and Stories, organize preparation, and manually record publication without connecting social accounts.
+
+<p><a href="https://github.com/surfahub/CreatorFlow"><img src="https://raw.githubusercontent.com/surfahub/CreatorFlow/7a9f7a1430d23f6c8e51c1451d3b6f0e779cee2e/Documentation/Screenshots/planner.png" width="150" alt="CreatorFlow editorial calendar"></a> <a href="https://github.com/surfahub/CreatorFlow"><img src="https://raw.githubusercontent.com/surfahub/CreatorFlow/7a9f7a1430d23f6c8e51c1451d3b6f0e779cee2e/Documentation/Screenshots/detail.png" width="150" alt="CreatorFlow editorial preparation detail"></a></p>
+
+- Swift 6, SwiftUI and SwiftData; native macOS target with an adaptive three-column workspace.
+- Explicit workflow rules, durable identity and transactional rollback; rescheduling preserves a ready draft across a disk-store reopen.
+- 13 iOS tests and 10 macOS hosted tests passed; both unsigned Release archives built. Mac process launch verified; desktop UI interaction and distribution are not yet verified.
+
+[Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
+
 ## Engineering focus
 
 | Area | Focus |
