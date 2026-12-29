@@ -35,6 +35,18 @@ A standalone native iOS demonstration of cancellation-safe async session ownersh
 
 [Architecture decisions](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Verification.md)
 
+### [Places · Field Notes](https://github.com/surfahub/Places)
+
+A native iPhone and iPad place-discovery demo, with MapKit search and an independent offline field guide.
+
+<p><a href="https://github.com/surfahub/Places"><img src="https://raw.githubusercontent.com/surfahub/Places/main/Documentation/Screenshots/explore.png" width="150" alt="Places Explore field guide"></a> <a href="https://github.com/surfahub/Places"><img src="https://raw.githubusercontent.com/surfahub/Places/main/Documentation/Screenshots/saved.png" width="150" alt="Places local saved collection"></a></p>
+
+- Swift 6, SwiftUI, MapKit and SwiftData; adaptive iPad layout.
+- Latest-query-wins search, controlled cancellation tests, and offline persistence of independent demo fixtures. Live search results stay transient.
+- Nine app-hosted XCTest cases and four iPhone simulator UI tests passed; unsigned Release archive built. External live search and physical device checks are not yet verified.
+
+[Architecture decisions](https://github.com/surfahub/Places/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/Places/blob/main/Documentation/Verification.md)
+
 ## Engineering focus
 
 | Area | Focus |
