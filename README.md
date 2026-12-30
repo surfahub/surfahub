@@ -65,9 +65,9 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 
 ### [AssetWorkbench](https://github.com/surfahub/AssetWorkbench)
 
-A native macOS interoperability lab: an AppKit `NSTableView` inside a SwiftUI catalog and metadata inspector, using synthetic media records. Stable UUID selections survive sorting and filtering; main-actor coordination avoids delegate feedback. An AVFoundation extension generates a silent synthetic clip and extracts a real thumbnail; operation IDs protect the preview from canceled or superseded selections. Eight tests passed, including actual AppKit delegate events and offline video encoding, thumbnail extraction and cancellation cleanup. Full window interaction and in-flight AVFoundation cancellation remain unverified.
+A native macOS interoperability lab: an AppKit `NSTableView` inside a SwiftUI catalog and metadata inspector, using synthetic media records. Stable UUID selections survive sorting and filtering; main-actor coordination avoids delegate feedback. An AVFoundation extension generates a silent synthetic clip and extracts a real thumbnail; operation IDs protect the preview from canceled or superseded selections. Eight tests passed, including actual AppKit delegate events and offline video encoding, thumbnail extraction and cancellation cleanup. Full window interaction and in-flight AVFoundation cancellation remain unverified. OSSignposter instrumentation and an opt-in benchmark report five real synthetic preview samples (median 63.915 ms on M4 Pro in Debug); no Instruments trace or optimization claim.
 
-[Architecture & verification](https://github.com/surfahub/AssetWorkbench/blob/main/Verification.md)
+[Architecture & verification](https://github.com/surfahub/AssetWorkbench/blob/main/Verification.md) · [Performance methodology](https://github.com/surfahub/AssetWorkbench/blob/main/Performance.md)
 
 ## Swift systems & backend
 
