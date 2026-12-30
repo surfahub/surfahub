@@ -58,7 +58,8 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 - Swift 6, SwiftUI and SwiftData; native macOS target with an adaptive three-column workspace.
 - Explicit workflow rules, durable identity and transactional rollback; rescheduling preserves a ready draft across a disk-store reopen.
 - Shared app-local schedule stage preference using Observation, environment injection and binding; stable selection identity and isolated defaults tests.
-- Updated macOS hosted suite: 13 passed; iOS app and test targets compiled. Baseline iOS 13 tests and unsigned archives passed before the change; updated UI interaction and distribution are not yet verified.
+- Native App Intent and App Shortcuts metadata for an explicit upcoming-content count; foreground and local authentication requested, with no draft contents or writes.
+- Updated macOS hosted suite: 16 passed, including direct intent tests; iOS app and test targets compiled. Actual Shortcuts/Siri invocation, OS authentication, updated UI and distribution are unverified.
 
 [Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
 
