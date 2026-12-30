@@ -43,7 +43,8 @@ A native iPhone and iPad place-discovery demo, with MapKit search and an indepen
 
 - Swift 6, SwiftUI, MapKit and SwiftData; adaptive iPad layout.
 - Latest-query-wins search, controlled cancellation tests, and offline persistence of independent demo fixtures. Live search results stay transient.
-- Nine app-hosted XCTest cases and four iPhone simulator UI tests passed; unsigned Release archive built. External live search and physical device checks are not yet verified.
+- Opt-in Demo-only debounced search; per-edit request identity protects against A→B→A stale results and failures. Live remains explicit submit-only.
+- Updated hosted iPhone simulator suite: 15 tests passed. Baseline four iPhone UI tests and unsigned Release archive passed before the feature; new UI interactions, external live search and physical devices remain unverified.
 
 [Architecture decisions](https://github.com/surfahub/Places/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/Places/blob/main/Documentation/Verification.md)
 
