@@ -59,6 +59,14 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 
 [Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
 
+## Applied AI lab
+
+### [AgentHarness](https://github.com/surfahub/AgentHarness)
+
+A small offline Python agent simulator demonstrating typed tool dispatch, exact human approval, bounded execution, exclusive artifact creation, and structured traces. All 14 deterministic tests passed locally; no live model or external action is included.
+
+[Architecture](https://github.com/surfahub/AgentHarness/blob/main/docs/architecture.md) · [Evaluations](https://github.com/surfahub/AgentHarness/blob/main/docs/evaluation.md)
+
 ## Learning resource
 
 [Swift Interview Practice](https://surfahub.github.io/swift-interview-practice/) · [Source and verification](https://github.com/surfahub/swift-interview-practice)
