@@ -68,7 +68,7 @@ A native macOS interoperability lab: an AppKit `NSTableView` inside a SwiftUI ca
 
 [Architecture & verification](https://github.com/surfahub/AssetWorkbench/blob/main/Verification.md)
 
-## Server-side Swift
+## Swift systems & backend
 
 ### [CreatorFlow API](https://github.com/surfahub/CreatorFlowAPI)
 
@@ -81,6 +81,12 @@ An independent Vapor REST API lab for fictional editorial plans: Swift 6, typed 
 A Swift 6 offline-first synchronization lab: atomic JSON outbox, idempotency receipts, lost-acknowledgment replay, explicit revision conflicts and bounded retries. Eight deterministic tests and CLI verification passed; a simulated retry retained exactly one authority write. The authority is in-process and in-memory, not a deployed or multi-device backend.
 
 [Verification](https://github.com/surfahub/SyncLab/blob/main/Verification.md)
+
+### [DownloadEngine](https://github.com/surfahub/DownloadEngine)
+
+A reusable Swift 6 SDK lab for bounded concurrent downloads: structured task groups, stable input ordering, typed partial failures and cooperative cancellation. A real URLSession transport enforces payload limits, MIME and status checks, and refuses redirects. Five Swift Testing cases and seven actual loopback HTTP checks passed; public HTTPS, timeout and live cancellation behavior remain unverified.
+
+[SDK and verification](https://github.com/surfahub/DownloadEngine/blob/main/Verification.md)
 
 ## Applied AI labs
 
