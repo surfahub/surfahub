@@ -76,6 +76,12 @@ An independent Vapor REST API lab for fictional editorial plans: Swift 6, typed 
 
 [Architecture & verification](https://github.com/surfahub/CreatorFlowAPI/blob/main/docs/design-and-verification.md)
 
+### [SyncLab](https://github.com/surfahub/SyncLab)
+
+A Swift 6 offline-first synchronization lab: atomic JSON outbox, idempotency receipts, lost-acknowledgment replay, explicit revision conflicts and bounded retries. Eight deterministic tests and CLI verification passed; a simulated retry retained exactly one authority write. The authority is in-process and in-memory, not a deployed or multi-device backend.
+
+[Verification](https://github.com/surfahub/SyncLab/blob/main/Verification.md)
+
 ## Applied AI labs
 
 ### [AgentHarness](https://github.com/surfahub/AgentHarness)
