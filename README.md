@@ -62,6 +62,12 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 
 [Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
 
+### [AssetWorkbench](https://github.com/surfahub/AssetWorkbench)
+
+A native macOS interoperability lab: an AppKit `NSTableView` inside a SwiftUI catalog and metadata inspector, using synthetic media records. Stable UUID selections survive sorting and filtering; main-actor coordination avoids delegate feedback. Four tests passed, including actual AppKit view instantiation and delegate events. Full window interaction is not yet verified.
+
+[Architecture & verification](https://github.com/surfahub/AssetWorkbench/blob/main/Verification.md)
+
 ## Server-side Swift
 
 ### [CreatorFlow API](https://github.com/surfahub/CreatorFlowAPI)
