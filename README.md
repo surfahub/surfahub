@@ -19,7 +19,8 @@ A native running metronome for iPhone, iPad and Apple Watch, with a macOS demo.
 
 - SwiftUI, AVAudioEngine, WidgetKit and native media controls.
 - Audio-clock scheduling, state isolation, background audio configuration and independent watchOS app.
-- Four core XCTest cases and one iPhone simulator UI test passed; unsigned Release archive built. Physical device and distribution verification remain in progress.
+- Reusable custom `@BoundedInt` property wrapper for BPM and click-volume limits; projected range drives the control, with isolated preferences and non-restarting audio gain updates.
+- Updated Mac suite: seven XCTest cases passed; iOS/watchOS simulator products and UI-test target compiled. Baseline iPhone UI test and unsigned archive passed; real audio routes, new UI and distribution remain unverified.
 
 [Architecture & source](https://github.com/surfahub/CadenceRunner#readme) · [Verification results](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Verification.md) · [Release checklist](https://github.com/surfahub/CadenceRunner/blob/main/Documentation/Release.md)
 
