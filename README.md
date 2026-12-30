@@ -67,7 +67,7 @@ An independent Vapor REST API lab for fictional editorial plans: Swift 6, typed 
 
 [Architecture & verification](https://github.com/surfahub/CreatorFlowAPI/blob/main/docs/design-and-verification.md)
 
-## Applied AI lab
+## Applied AI labs
 
 ### [AgentHarness](https://github.com/surfahub/AgentHarness)
 
@@ -75,11 +75,17 @@ A small offline Python agent simulator demonstrating typed tool dispatch, exact 
 
 [Architecture](https://github.com/surfahub/AgentHarness/blob/main/docs/architecture.md) · [Evaluations](https://github.com/surfahub/AgentHarness/blob/main/docs/evaluation.md)
 
+### [BriefAI](https://github.com/surfahub/BriefAI)
+
+A native macOS SwiftUI experiment with Apple's on-device Foundation Models: guided structured generation, model availability, validated domain output, explicit prewritten fallback, and cancellation-safe presentation state. Six Swift Testing cases passed, and a real on-device synthetic-note inference was verified. The GUI compiles; interactive UI testing is pending.
+
+[Verification and scope](https://github.com/surfahub/BriefAI/blob/main/docs/verification.md) · [Actual synthetic result](https://github.com/surfahub/BriefAI/blob/main/docs/live-probe.txt)
+
 ## Learning resource
 
 [Swift Interview Practice](https://surfahub.github.io/swift-interview-practice/) · [Source and verification](https://github.com/surfahub/swift-interview-practice)
 
-An interactive, documentation-based collection of original Swift and Apple-platform practice questions. The first edition includes 18 reviewed scenarios with references, explicit verification limits and browser-local study marks.
+An interactive, documentation-based collection of original Swift and Apple-platform practice questions. The current edition includes 27 reviewed scenarios with references, explicit verification limits and browser-local study marks.
 
 ## Engineering focus
 
