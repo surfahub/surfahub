@@ -59,6 +59,14 @@ A native editorial planning workspace for creators on iPhone, iPad and macOS. Pl
 
 [Architecture decisions](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/CreatorFlow/blob/main/Documentation/Verification.md)
 
+## Server-side Swift
+
+### [CreatorFlow API](https://github.com/surfahub/CreatorFlowAPI)
+
+An independent Vapor REST API lab for fictional editorial plans: Swift 6, typed input validation, actor-isolated in-memory storage, pagination, and revision-checked writes. Four automated tests and fourteen actual local HTTP checks passed on macOS; no deployment or durable storage is claimed.
+
+[Architecture & verification](https://github.com/surfahub/CreatorFlowAPI/blob/main/docs/design-and-verification.md)
+
 ## Applied AI lab
 
 ### [AgentHarness](https://github.com/surfahub/AgentHarness)
