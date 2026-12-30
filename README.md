@@ -32,7 +32,8 @@ A standalone native iOS demonstration of cancellation-safe async session ownersh
 
 - SwiftUI with a native UIKit secure-input adapter, strict concurrency and dependency injection.
 - Deterministic tests reproduce a superseded request completing late; only the current request can change session state.
-- Seven core unit tests and two iPhone simulator UI tests passed; unsigned Release archive built. Uses a local synthetic service, not production authentication.
+- Native accessibility labels and count-only value for secure input, named progress and error states; tested via UIKit properties and simulator accessibility queries.
+- Eight hosted unit tests and three actual iPhone simulator UI tests passed; baseline unsigned Release archive was not regenerated. VoiceOver navigation and large-text layout remain manual checks. Local synthetic service, not production authentication.
 
 [Architecture decisions](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Architecture.md) · [Verification results](https://github.com/surfahub/AuthFlow/blob/main/Documentation/Verification.md)
 
